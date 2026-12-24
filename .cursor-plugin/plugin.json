@@ -1,0 +1,18 @@
+{
+  "name": "fin3000",
+  "version": "1.6.2",
+  "description": "Offene Rechnungen, Belege und Berichte in Fin3000 über MCP abrufen.",
+  "author": {
+    "name": "Ideal3000 GmbH"
+  },
+  "homepage": "https://fin3000.com/ki-assistent/",
+  "license": "Apache-2.0",
+  "keywords": [
+    "fin3000",
+    "buchhaltung",
+    "rechnungen",
+    "mcp"
+  ],
+  "logo": "assets/icon.png",
+  "displayName": "Fin3000"
+}
