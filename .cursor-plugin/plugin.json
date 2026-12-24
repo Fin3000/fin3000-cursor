@@ -1,7 +1,7 @@
 {
   "name": "fin3000",
   "version": "1.6.2",
-  "description": "Offene Rechnungen, Belege und Berichte in Fin3000 über MCP abrufen.",
+  "description": "Rechnungen schreiben und Buchhaltung erledigen – für Unternehmen jeder Größe in Deutschland. Nach DATEV-Kontenrahmen SKR03 oder SKR04 buchen.",
   "author": {
     "name": "Ideal3000 GmbH"
   },
