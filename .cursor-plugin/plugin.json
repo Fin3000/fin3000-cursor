@@ -1,7 +1,7 @@
 {
   "name": "fin3000",
   "version": "1.6.2",
-  "description": "Rechnungen schreiben und Buchhaltung erledigen – für Unternehmen jeder Größe in Deutschland. Nach DATEV-Kontenrahmen SKR03 oder SKR04 buchen.",
+  "description": "Buchhaltung selber machen lassen. Verbinde deinen KI-Agenten per MCP mit Fin3000. Er bucht nach DATEV und bereitet den ELSTER-Versand vor.",
   "author": {
     "name": "Ideal3000 GmbH"
   },
