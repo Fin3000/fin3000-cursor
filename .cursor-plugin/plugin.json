@@ -1,6 +1,6 @@
 {
   "name": "fin3000",
-  "version": "1.6.2",
+  "version": "1.7.0",
   "description": "Buchhaltung selber machen lassen. Verbinde deinen KI-Agenten per MCP mit Fin3000.com. Er bucht nach DATEV und bereitet den ELSTER-Versand vor.",
   "author": {
     "name": "Ideal3000 GmbH"
